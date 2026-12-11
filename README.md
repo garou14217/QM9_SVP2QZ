@@ -174,3 +174,11 @@ During database conversion, molecular indices are cross-checked across all three
 The stored Hamiltonian and density matrices are reconstructed and validated against their symmetrized source matrices. All other retained data fields are verified against the original data.
 
 Only files that successfully pass the validation procedure are finalized for distribution.
+
+## Dataset Download
+
+The dataset is available as independently accessible
+HDF5 files through GitHub Releases.
+
+- [Download Dataset](https://github.com/garou14217/QM9_SVP2QZ/releases)
+- [Latest Release](https://github.com/garou14217/QM9_SVP2QZ/releases/latest)
